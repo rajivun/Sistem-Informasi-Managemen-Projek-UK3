@@ -1,10 +1,10 @@
 @extends('layouts.base')
 @section('body')
-@php $u = auth()->user(); $nav = ['/dashboard' => 'Dasbor', '/dokumen' => 'Dokumen', '/tracker' => 'Tracker', '/inventory' => 'Inventory']; @endphp
+@php $u = auth()->user(); $nav = ['/dashboard' => 'Dasbor', '/dokumen' => 'Ajukan Dokumen', '/arsip' => 'Arsip', '/inventory' => 'Inventory']; @endphp
 <div class="app">
   <aside class="side">
     <div class="me"><b>{{ $u->name }}</b><small>{{ $u->roleLabel() }}{{ $u->department ? ' · ' . $u->department : '' }}</small></div>
-    @foreach ($nav as $href => $label)<a href="{{ $href }}" class="{{ request()->is(ltrim($href, '/')) ? 'on' : '' }}">{{ $label }}</a>@endforeach
+    @foreach ($nav as $href => $label)<a href="{{ $href }}" class="{{ request()->is(ltrim($href, '/'), ltrim($href, '/') . '/*') ? 'on' : '' }}">{{ $label }}</a>@endforeach
     <form method="post" action="/logout">@csrf<button>Keluar</button></form>
   </aside>
   <main class="main">

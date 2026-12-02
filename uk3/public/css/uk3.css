@@ -55,4 +55,5 @@ th,td{padding:.55rem .6rem;border-bottom:1px solid #fff2;text-align:left;font-si
 .g-bar{position:absolute;top:0;height:100%;border-radius:6px;min-width:6px}
 .g-bar.todo{background:#5b6477}.g-bar.progress{background:var(--warn)}.g-bar.done{background:var(--ok)}
 .g-row select{width:auto;padding:.15rem .4rem;margin-top:.2rem;font-size:.8rem}
+.role.multi{align-items:flex-start}.role .subs{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.7rem}.role .subs a{background:var(--bg);border:1px solid #c9ced8;border-radius:99px;padding:.35rem 1rem;text-decoration:none;color:var(--navy);font-size:.92rem}.role .subs a:hover{background:var(--paper)}
 @media(max-width:800px){.split,.app{grid-template-columns:1fr}.hero{padding:2rem}.hero h1{font-size:3rem}.stage{padding:2rem 1.2rem}.g-row{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap}.side .me{display:none}}
